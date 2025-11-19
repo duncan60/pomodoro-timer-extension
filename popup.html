@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>🍅 Pomodoro Timer</h1>
+  <div class="container">
+    <div id="selection-view">
+      <div class="timer-controls">
+        <button id="pomodoro">🍅 Pomodoro (25m)</button>
+        <button id="short-break">☕ Short Break (5m)</button>
+        <button id="long-break">🧘 Long Break (15m)</button>
+      </div>
+    </div>
+
+    <div id="countdown-view" class="hidden">
+      <div id="timer-display">00:00</div>
+      <div id="cycle-info" style="text-align: center; color: #636e72; margin-bottom: 10px; font-size: 0.9rem;"></div>
+      <button id="stop-timer">⏹ Stop</button>
+      <button id="go-back" class="hidden">↩ Go Back</button>
+    </div>
+
+    <div id="status">Select a mode to start</div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+
+</html>

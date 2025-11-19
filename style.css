@@ -1,0 +1,150 @@
+:root {
+    --primary-color: #ff6b6b;
+    /* Tomato/Red-Orange */
+    --secondary-color: #4ecdc4;
+    /* Teal/Green */
+    --tertiary-color: #45b7d1;
+    /* Blue/Indigo */
+    --danger-color: #ffe66d;
+    /* Yellowish for reset/warning, or maybe just a soft gray */
+    --bg-color: #f7f9fc;
+    --text-color: #2d3436;
+    --card-bg: #ffffff;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    width: 300px;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: var(--text-color);
+    text-align: center;
+}
+
+.container {
+    width: 100%;
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.timer-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+button {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.1s ease, box-shadow 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: white;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+#pomodoro {
+    background-color: var(--primary-color);
+}
+
+#short-break {
+    background-color: var(--secondary-color);
+}
+
+#long-break {
+    background-color: var(--tertiary-color);
+}
+
+#reset {
+    background-color: #ff4757;
+    /* Explicit red for reset */
+    margin-top: 10px;
+    width: 100%;
+}
+
+#stop-timer,
+#go-back {
+    background-color: var(--danger-color);
+    color: var(--text-color);
+    margin-top: 10px;
+    width: 100%;
+}
+
+#status {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #636e72;
+    text-align: center;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#timer-display {
+    font-size: 3rem;
+    font-weight: bold;
+    text-align: center;
+    margin: 20px 0;
+    color: var(--text-color);
+}
+
+.text-pomodoro {
+    color: var(--primary-color) !important;
+}
+
+.text-short-break {
+    color: var(--secondary-color) !important;
+}
+
+.text-long-break {
+    color: var(--tertiary-color) !important;
+}
+
+@keyframes blink {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.blinking {
+    animation: blink 1.5s infinite;
+}

@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Pomodoro Timer",
+  "version": "1.0.0",
+  "description": "A Pomodoro Timer that alerts after a set number of seconds.",
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "alarms",
+    "activeTab",
+    "scripting",
+    "storage",
+    "tabs",
+    "notifications"
+  ]
+}
